@@ -1,0 +1,96 @@
+import java.util.Scanner;
+public class factorial
+ {
+       public static void main (String[] args)
+       {   
+              CalVal cv=new CalVal();
+              Scanner scanner = new Scanner (System.in);
+              System.out.print("Enter your choice 1-fact,2-fibb,3-fact-Rec,4-fibb-Rec,0-Exit");
+              int choice = scanner.nextInt();
+              while(choice!=0)
+              {
+                   if(choice==1)
+                   {
+                           system.out.print("Enter Any number to find factorial");
+                           int num1 = scanner.nextInt();
+                           cv.fact(num1);
+                   }
+                   if(choice==2)
+                   {
+                           system.out.print("Enter total no of terms");
+                           int num1 = scanner.nextInt();
+                           cv.fibb(num1);
+                   }
+                   if(choice==3)
+                   {
+                           system.out.print("Enter any number to find factorial");
+                           int num1 = scanner.nextInt();
+                           int result=cv.factRec(num);
+                           system.out.print1n("factorial is"+result);
+                   }
+                   if (choice==4)
+                   {
+                           system.out.print("Enter total no.of terms");
+                           int num1 = scanner.nextInt();
+                           system.out.print("fib series is");
+                           for(int i=0;i<=num1;i++)
+                                   system.out.print("+cv.fibbRec(i)");
+                   }
+
+
+
+                   System.out.print1n("Do you want to continue(1-yes/0-no)");
+                   int ch =scanner.nextInt();
+                   if(ch==1) 
+                   {
+                      system.out.print("Enter your choice 1-fact,2-fibb,3-fact-Rec,4-fibb-Rec,0-Exit");
+                      choice = scanner.nextInt();
+                   }
+                   else
+                   {
+                      break;
+                   }
+              }
+          }
+    }
+  class CalVal
+  {
+     void fact (int n)
+     {
+           int f =1;
+           for(int i=n;i>1;i--)
+                   f=f*i;
+           system.out.print1n("factrioal is "+f);
+     }
+     void fibb(int n)
+     {
+              int f=0,s=1,sum=0;
+              system.out.print(f + ""+ s "");
+              for(int i=3;i<=n;i++)
+              { 
+                    sum=f+s;
+                    f=s; 
+                    s=sum;
+                    System.out.print(sum +"");
+              }
+              int factRec(int n)
+              {   
+                       if(n==1)
+                              return 1;
+                       else
+                              return n*factRec(n-1);
+              }
+              int fibbRec(int n )
+              {
+                    if(n==0 || n==1)
+                            return n ;
+                    else
+                        return fibbRec(n-1)+fibbRec(n-2);
+               
+
+               }
+ 
+
+
+
+ }
